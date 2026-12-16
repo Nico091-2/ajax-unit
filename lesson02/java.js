@@ -20,4 +20,4 @@ function greet(){
 /*
 1.asychone, javascript, xml
 2. It lets it send out functions u ask for 
-3.pro that you can contact and cons u cant do anyting else but that certain thing
+3.pro that you can contact and cons u cant do anyting else but that certain thing;
