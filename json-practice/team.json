@@ -1,0 +1,46 @@
+[
+  {
+    "teamName": "Ghost",
+    "sport": "Call Of Duty",
+    "coach": {
+      "name": "Nick",
+      "yearsCoaching": 0
+    },
+    "players": [
+      { "name": "Matt", "number": 76 }
+    ]
+  },
+  {
+    "teamName": "Ghost",
+    "sport": "Call Of Duty",
+    "coach": {
+      "name": "Nick",
+      "yearsCoaching": 0
+    },
+    "players": [
+      { "name": "Alfonso", "number": 10 }
+    ]
+  },
+  {
+    "teamName": "Ghost",
+    "sport": "Call Of Duty",
+    "coach": {
+      "name": "Nick",
+      "yearsCoaching": 0
+    },
+    "players": [
+      { "name": "Cris", "number": 9 }
+    ]
+  },
+  {
+    "teamName": "Ghost",
+    "sport": "Call Of Duty",
+    "coach": {
+      "name": "Nick",
+      "yearsCoaching": 0
+    },
+    "players": [
+      { "name": "Yunus", "number": 69 }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "K Like A Russian",
+    "artist": "Juice WRLD",
+    "minutes": 3.5,
+    "explicit": true
+  },
+  {
+    "title": "Santa Baby(with Henri Rene & His Orchestra)",
+    "artist": "Eartha Kitt, Henri Rene and...",
+    "minutes": 3.5,
+    "explicit": false
+  },
+  {
+    "title": "Black Beatles",
+    "artist": "",
+    "minutes": 3.5,
+    "explicit": false
+  },
+  {
+    "title": "Hound dog",
+    "artist": "Elvis presley",
+    "minutes": 3.5,
+    "explicit": false
+  }
+]

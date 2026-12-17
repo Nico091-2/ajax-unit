@@ -1,0 +1,26 @@
+[
+{
+  "name": "Nick",
+  "grade": 12,
+  "isSenior": true,
+  "favoriteFoods": ["Pizza", "Tacos", "Smashburger"]
+}
+{
+  "name": "Matt",
+  "grade": 9,
+  "isSenior": false,
+  "favoriteFoods": ["Taking the L", "Rocks", "Air"]
+}
+{
+  "name": "alfonso",
+  "grade": 12,
+  "isSenior": true,
+  "favoriteFoods": ["Pizza", "Tacos", "pasta"]
+}
+{
+  "name": "cris",
+  "grade": 12,
+  "isSenior": true,
+  "favoriteFoods": ["noodles", "coal", "pavement"]
+}
+]

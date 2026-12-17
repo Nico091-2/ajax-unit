@@ -1,0 +1,20 @@
+{
+  "date": "Monday",
+  "items": [
+    {
+      "item": "pizza",
+      "price": 3.50,
+      "vegetarian": false
+    },
+    {
+      "item": "Smash Burger",
+      "price": 6.99,
+      "vegetarian": false
+    },
+    {
+      "item": "Salad",
+      "price": 10.50,
+      "vegetarian": true
+    }
+  ]
+}
